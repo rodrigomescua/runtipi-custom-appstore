@@ -12,14 +12,14 @@
     "featured"
   ],
   "description": "A smart grocery list and recipe manager.",
-  "tipi_version": 14,
-  "version": "v0.8.1",
+  "tipi_version": 15,
+  "version": "v0.9.1",
   "source": "https://github.com/tombursch/kitchenowl",
   "supported_architectures": [
     "amd64"
   ],
   "created_at": 1731806734301,
-  "updated_at": 1794106194304,
+  "updated_at": 1796011983731,
   "form_fields": [
     {
       "type": "text",
