@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.runtipi.io/v2/app-info.json",
+  "name": "HolyArrs",
+  "id": "holyarrs",
+  "available": true,
+  "short_desc": "Gerencie filmes, séries e músicas em um só lugar",
+  "author": "HolyArrs",
+  "port": 8891,
+  "categories": [
+    "media"
+  ],
+  "description": "Alternativa unificada a Sonarr, Radarr e ferramentas relacionadas, com organização de mídia e integração com downloaders.",
+  "tipi_version": 1,
+  "version": "1.3.12",
+  "source": "https://github.com/HolyArrs/HolyArrs",
+  "exposable": true,
+  "dynamic_config": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "created_at": 1796060810256,
+  "updated_at": 1796060810256,
+  "form_fields": [],
+  "urn": "tipi://holyarrs"
+}
