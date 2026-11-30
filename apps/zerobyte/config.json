@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "Zerobyte automates encrypted backups of locally mounted directories using Restic, with scheduling, retention policies, monitoring, and local or cloud storage destinations.",
-  "tipi_version": 4,
-  "version": "v0.44.2",
+  "tipi_version": 5,
+  "version": "v0.46.0",
   "source": "https://github.com/nicotsx/zerobyte",
   "exposable": true,
   "supported_architectures": [
@@ -18,7 +18,7 @@
     "amd64"
   ],
   "created_at": 1764341309733,
-  "updated_at": 1794270616866,
+  "updated_at": 1795973207111,
   "dynamic_config": true,
   "form_fields": [
     {
