@@ -12,9 +12,9 @@
 - Keep `config.json` and `docker-compose.yml` in sync when updating an app.
 - Use `bun scripts/update-config.ts apps/<app-name>/docker-compose.yml` after image-tag changes.
 
-## Apps available (68)
+## Apps available (69)
 
-| Name                                                                             | Description                                                                                        | Port | Dynamic (68) |
+| Name                                                                             | Description                                                                                        | Port | Dynamic (69) |
 | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---- | ------------ |
 | [8mb.local](https://github.com/JMS1717/8mb.local)                                | Self-hosted GPU video compressor                                                                   | 8846 | yes          |
 | [Blinko](https://github.com/blinko-space/blinko)                                 | Note taking, to-do and moodboard application                                                       | 8831 | yes          |
@@ -31,6 +31,7 @@
 | [FreshRSS Image Cache](https://github.com/s373r/freshrss-image-cache-service-rs) | Persistent image cache for the FreshRSS image cache plugin.                                        | 8875 | yes          |
 | [GeoPulse](https://github.com/tess1o/geopulse)                                   | Self-hosted location tracking and analysis platform                                                | 8844 | yes          |
 | [Glean](https://github.com/LeslieLeung/glean)                                    | Self-hosted RSS reader and personal knowledge management                                           | 8845 | yes          |
+| [HolyArrs](https://github.com/HolyArrs/HolyArrs)                                 | Gerencie filmes, séries e músicas em um só lugar                                                   | 8891 | yes          |
 | [html2rss](https://github.com/html2rss/html2rss-web)                             | Turn websites into RSS and JSON feeds                                                              | 8857 | yes          |
 | [Ignis](https://github.com/Nystik-gh/ignis)                                      | Run Obsidian as a self-hosted web app. Not remote desktop, an actual web app.                      | 8287 | yes          |
 | [ImageMagick WebGUI](https://github.com/PrzemekSkw/imagemagick-webui)            | Modern web interface for ImageMagick with AI-powered image processing                              | 8848 | yes          |
