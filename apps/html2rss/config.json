@@ -11,8 +11,8 @@
     "utilities"
   ],
   "description": "html2rss-web turns almost any website into an RSS or JSON feed using automatic scraping, then serves the generated feeds through a web application.",
-  "tipi_version": 23,
-  "version": "1.19.2",
+  "tipi_version": 24,
+  "version": "1.20.0",
   "source": "https://github.com/html2rss/html2rss-web",
   "exposable": true,
   "dynamic_config": true,
@@ -21,7 +21,7 @@
     "arm64"
   ],
   "created_at": 1787318478281,
-  "updated_at": 1796075943103,
+  "updated_at": 1796144887089,
   "form_fields": [
     {
       "type": "random",
