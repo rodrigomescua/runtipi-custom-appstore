@@ -1,6 +1,6 @@
 services:
   holyarrs:
-    image: holyarrs/holyarrs:1.3.18
+    image: holyarrs/holyarrs:1.3.20
     environment:
       - PUID=1000
       - PGID=1000
