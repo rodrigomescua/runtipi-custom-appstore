@@ -1,6 +1,6 @@
 services:
   muxarr:
-    image: ghcr.io/kirovair/muxarr:0.9.20
+    image: ghcr.io/kirovair/muxarr:0.9.21
     environment:
       - TZ=${TZ}
       - PUID=1000
