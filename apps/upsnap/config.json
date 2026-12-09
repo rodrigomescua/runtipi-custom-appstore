@@ -11,8 +11,8 @@
     "utilities"
   ],
   "description": "A simple wake on lan web app written with SvelteKit, Go and PocketBase.",
-  "tipi_version": 39,
-  "version": "5.7.3",
+  "tipi_version": 40,
+  "version": "5.7.5",
   "source": "https://github.com/seriousm4x/UpSnap",
   "exposable": true,
   "dynamic_config": true,
@@ -20,6 +20,6 @@
     "amd64"
   ],
   "created_at": 1733750038001,
-  "updated_at": 1794002026180,
+  "updated_at": 1796782393331,
   "urn": "tipi://upsnap"
 }
