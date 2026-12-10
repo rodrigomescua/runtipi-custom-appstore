@@ -1,6 +1,6 @@
 services:
   reitti:
-    image: dedicatedcode/reitti:5.13.3
+    image: dedicatedcode/reitti:5.13.4
     volumes:
       - ${APP_DATA_DIR}/data/data:/data
     environment:
