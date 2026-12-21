@@ -10,8 +10,8 @@
     "media"
   ],
   "description": "Alternativa unificada a Sonarr, Radarr e ferramentas relacionadas, com organização de mídia e integração com downloaders.",
-  "tipi_version": 7,
-  "version": "1.3.32",
+  "tipi_version": 8,
+  "version": "1.4.12",
   "source": "https://github.com/HolyArrs/HolyArrs",
   "exposable": true,
   "dynamic_config": true,
@@ -20,7 +20,7 @@
     "arm64"
   ],
   "created_at": 1796060810256,
-  "updated_at": 1796730221680,
+  "updated_at": 1797836549178,
   "form_fields": [],
   "urn": "tipi://holyarrs"
 }
