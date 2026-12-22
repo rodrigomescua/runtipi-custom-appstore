@@ -1,6 +1,6 @@
 services:
   upsnap:
-    image: ghcr.io/seriousm4x/upsnap:5.7.5
+    image: ghcr.io/seriousm4x/upsnap:5.7.7
     environment:
       - TZ=${TZ}
       - UPSNAP_INTERVAL=*/10 * * * * *
