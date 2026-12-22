@@ -11,8 +11,8 @@
     "social"
   ],
   "description": "Yuvomi is a private, self-hosted family planner for calendars, tasks, shopping lists, budgets, contacts and shared household documents.",
-  "tipi_version": 94,
-  "version": "2.100.0",
+  "tipi_version": 95,
+  "version": "2.101.0",
   "source": "https://github.com/ulsklyc/yuvomi",
   "exposable": true,
   "dynamic_config": true,
@@ -21,7 +21,7 @@
     "arm64"
   ],
   "created_at": 1785711600000,
-  "updated_at": 1797171301947,
+  "updated_at": 1797957012810,
   "form_fields": [
     {
       "type": "random",
