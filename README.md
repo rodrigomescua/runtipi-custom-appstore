@@ -12,9 +12,9 @@
 - Keep `config.json` and `docker-compose.yml` in sync when updating an app.
 - Use `bun scripts/update-config.ts apps/<app-name>/docker-compose.yml` after image-tag changes.
 
-## Apps available (69)
+## Apps available (70)
 
-| Name                                                                             | Description                                                                                        | Port | Dynamic (69) |
+| Name                                                                             | Description                                                                                        | Port | Dynamic (70) |
 | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---- | ------------ |
 | [8mb.local](https://github.com/JMS1717/8mb.local)                                | Self-hosted GPU video compressor                                                                   | 8846 | yes          |
 | [Blinko](https://github.com/blinko-space/blinko)                                 | Note taking, to-do and moodboard application                                                       | 8831 | yes          |
@@ -28,6 +28,7 @@
 | [Faved](https://github.com/denho/faved)                                          | Self-hosted bookmark manager with tagging                                                          | 8842 | yes          |
 | [FileBrowser Quantum](https://github.com/gtsteffaniak/filebrowser)               | FileBrowser Quantum is a web-based file manager and browser.                                       | 8837 | yes          |
 | [FileFlows](https://github.com/revenz/FileFlows)                                 | File processing automation server for media transcoding and workflow pipelines                     | 8836 | yes          |
+| [FreshRSS](https://github.com/FreshRSS/FreshRSS)                                 | A free, self-hostable aggregator…                                                                  | 8877 | yes          |
 | [FreshRSS Image Cache](https://github.com/s373r/freshrss-image-cache-service-rs) | Persistent image cache for the FreshRSS image cache plugin.                                        | 8875 | yes          |
 | [GeoPulse](https://github.com/tess1o/geopulse)                                   | Self-hosted location tracking and analysis platform                                                | 8844 | yes          |
 | [Glean](https://github.com/LeslieLeung/glean)                                    | Self-hosted RSS reader and personal knowledge management                                           | 8845 | yes          |
