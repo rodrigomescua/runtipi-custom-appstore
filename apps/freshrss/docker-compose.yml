@@ -1,0 +1,52 @@
+services:
+  freshrss:
+    image: lscr.io/linuxserver/freshrss:1.31.0
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: ${TZ}
+      DOCKER_MODS: ghcr.io/mentalfs/linuxserver-mods:freshrss-extensions
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+    healthcheck:
+      test: ["CMD", "/app/www/cli/health.php"]
+      timeout: 10s
+      start_period: 60s
+      start_interval: 11s
+      interval: 75s
+      retries: 3
+    depends_on:
+      freshrss-db:
+        condition: service_healthy
+    x-runtipi:
+      is_main: true
+      internal_port: 80
+
+  freshrss-db:
+    image: postgres:19
+    container_name: freshrss-db
+    hostname: freshrss-db
+    restart: unless-stopped
+    logging:
+      options:
+        max-size: 10m
+    volumes:
+      - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql
+    environment:
+      POSTGRES_DB: freshrss
+      POSTGRES_USER: freshrss
+      POSTGRES_PASSWORD: freshrss
+      TZ: ${TZ}
+    command:
+      - -c
+      - shared_buffers=1GB
+      - -c
+      - work_mem=32MB
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "freshrss", "-d", "freshrss"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+x-runtipi:
+  schema_version: 2
