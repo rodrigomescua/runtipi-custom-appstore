@@ -94,6 +94,30 @@
       "automergeType": "pr"
     },
     {
+      "description": "Automerge minor, patch, and digest updates for selected apps",
+      "matchFileNames": [
+        "apps/dawarich/docker-compose.yml",
+        "apps/holyarrs/docker-compose.yml",
+        "apps/html2rss/docker-compose.yml",
+        "apps/m3u-editor/docker-compose.yml",
+        "apps/muxarr/docker-compose.yml",
+        "apps/ododash/docker-compose.yml",
+        "apps/reitti/docker-compose.yml",
+        "apps/securo/docker-compose.yml",
+        "apps/traefik-manager/docker-compose.yml",
+        "apps/yuvomi/docker-compose.yml"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest"
+      ],
+      "automerge": true,
+      "platformAutomerge": true,
+      "recreateWhen": "always",
+      "automergeType": "pr"
+    },
+    {
       "description": "Allow dev-* tags for m3u-editor",
       "matchPackageNames": [
         "sparkison/m3u-editor"
