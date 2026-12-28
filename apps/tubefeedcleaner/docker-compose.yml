@@ -10,7 +10,7 @@ services:
       - CHROME_PROFILE=/data/chrome/cleaner-profile
     volumes:
       - ${APP_DATA_DIR}/data/data:/app/data
-      - ${APP_DATA_DIR}/data/chrome:/data/chrome
+      - ${APP_DATA_DIR}/data/cleaner-profile:/data/chrome/cleaner-profile
     shm_size: 1gb
     x-runtipi:
       is_main: true
