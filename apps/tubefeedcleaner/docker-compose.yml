@@ -1,6 +1,6 @@
 services:
   tubefeedcleaner:
-    image: ghcr.io/rodrigomescua/tubefeedcleaner:1.0.0
+    image: ghcr.io/rodrigomescua/tubefeedcleaner:1.0.1
     restart: unless-stopped
     init: true
     environment:

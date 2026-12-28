@@ -11,8 +11,8 @@
     "automation"
   ],
   "description": "Automatically hides YouTube subscription videos matching configured words and phrases, with a web panel for rules and history.",
-  "tipi_version": 2,
-  "version": "1.0.0",
+  "tipi_version": 3,
+  "version": "1.0.1",
   "source": "https://github.com/rodrigomescua/TubeFeedCleaner",
   "exposable": false,
   "dynamic_config": true,
@@ -20,7 +20,7 @@
     "amd64"
   ],
   "created_at": 1794321358654,
-  "updated_at": 1798469930558,
+  "updated_at": 1798470561200,
   "form_fields": [],
   "urn": "tipi://tubefeedcleaner"
 }
