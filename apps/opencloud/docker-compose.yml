@@ -1,0 +1,69 @@
+services:
+  opencloud:
+    image: opencloudeu/opencloud-rolling:9.3.0
+    user: '0:0'
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true
+    entrypoint: [/bin/sh, -ec]
+    command:
+      - |
+        # Prepare fresh bind mounts before dropping privileges.
+        chown 1000:1000 /etc/opencloud /var/lib/opencloud
+        exec su -p -s /bin/sh -c '
+          set -e
+          if [ ! -f /etc/opencloud/opencloud.yaml ]; then
+            opencloud init --insecure=false --quiet
+          fi
+          exec opencloud server
+        ' opencloud-user
+    environment:
+      OC_URL: https://${APP_DOMAIN:?Enable HTTPS exposure and set the app domain in Runtipi}
+      OC_INSECURE: 'false'
+      OC_EXCLUDE_RUN_SERVICES: thumbnails
+      WEBDAV_THUMBNAILS_GENERATOR_URL: http://thumbnails:9186
+      PROXY_HTTP_ADDR: 0.0.0.0:9200
+      PROXY_TLS: 'false'
+      IDM_ADMIN_PASSWORD: ${OPENCLOUD_ADMIN_PASSWORD:?Set the initial OpenCloud admin password}
+    volumes:
+      - ${APP_DATA_DIR}/data/config/opencloud:/etc/opencloud
+      - ${APP_DATA_DIR}/data/storage/opencloud:/var/lib/opencloud
+    depends_on:
+      thumbnails:
+        condition: service_healthy
+    restart: unless-stopped
+    x-runtipi:
+      is_main: true
+      internal_port: 9200
+
+  thumbnails:
+    image: opencloudeu/opencloud-rolling:9.3.0
+    user: '1000:1000'
+    command: [thumbnails, server]
+    environment:
+      THUMBNAILS_HTTP_ADDR: 0.0.0.0:9186
+      MICRO_REGISTRY: memory
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m
+      - /etc/opencloud
+      - /var/lib/opencloud
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: [CMD, opencloud, thumbnails, health]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+    restart: unless-stopped
+
+x-runtipi:
+  schema_version: 2

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.runtipi.io/v2/app-info.json",
+  "name": "OpenCloud",
+  "id": "opencloud",
+  "available": true,
+  "short_desc": "Sync and share files with OpenCloud.",
+  "author": "OpenCloud",
+  "port": 8806,
+  "categories": [
+    "data"
+  ],
+  "description": "OpenCloud is a self-hosted platform for storing, syncing, and sharing files.",
+  "tipi_version": 1,
+  "version": "9.3.0",
+  "source": "https://github.com/opencloud-eu/opencloud",
+  "exposable": true,
+  "dynamic_config": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "created_at": 1798548620635,
+  "updated_at": 1798549354348,
+  "form_fields": [
+    {
+      "env_variable": "OPENCLOUD_ADMIN_PASSWORD",
+      "label": "Initial admin password",
+      "type": "password",
+      "required": true
+    }
+  ],
+  "urn": "tipi://opencloud"
+}
