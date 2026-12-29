@@ -23,7 +23,7 @@ services:
           exec opencloud server
         ' opencloud-user
     environment:
-      OC_URL: https://${APP_DOMAIN:?Enable HTTPS exposure and set the app domain in Runtipi}
+      OC_URL: https://${APP_DOMAIN}
       OC_INSECURE: 'false'
       OC_EXCLUDE_RUN_SERVICES: thumbnails
       WEBDAV_THUMBNAILS_GENERATOR_URL: http://thumbnails:9186
