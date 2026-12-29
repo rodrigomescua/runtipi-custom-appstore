@@ -12,9 +12,9 @@
 - Keep `config.json` and `docker-compose.yml` in sync when updating an app.
 - Use `bun scripts/update-config.ts apps/<app-name>/docker-compose.yml` after image-tag changes.
 
-## Apps available (70)
+## Apps available (71)
 
-| Name                                                                             | Description                                                                                        | Port | Dynamic (70) |
+| Name                                                                             | Description                                                                                        | Port | Dynamic (71) |
 | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---- | ------------ |
 | [8mb.local](https://github.com/JMS1717/8mb.local)                                | Self-hosted GPU video compressor                                                                   | 8846 | yes          |
 | [Blinko](https://github.com/blinko-space/blinko)                                 | Note taking, to-do and moodboard application                                                       | 8831 | yes          |
@@ -51,6 +51,7 @@
 | [OdoDash](https://github.com/moshiur-hridoy/OdoDash)                             | Self-hosted vehicle, fuel, expense and maintenance tracker                                         | 8805 | yes          |
 | [OmniTools](https://github.com/iib0011/omni-tools)                               | Self-hosted collection of browser-based utilities                                                  | 8870 | yes          |
 | [Omoide](https://github.com/EinAeffchen/Omoide)                                  | Offline-first photo and video library with AI organization                                         | 8841 | yes          |
+| [OpenCloud](https://github.com/opencloud-eu/opencloud)                           | Sync and share files with OpenCloud.                                                               | 8806 | yes          |
 | [Photon](https://github.com/rtuszik/photon-docker)                               | This is an unofficial docker image for Photon                                                      | 8825 | yes          |
 | [Piwigo](https://github.com/Piwigo/Piwigo)                                       | Open-source photo gallery software                                                                 | 8849 | yes          |
 | [PriceBuddy](https://github.com/jez500/pricebuddy)                               | Self-hosted price tracker with notifications                                                       | 8839 | yes          |
